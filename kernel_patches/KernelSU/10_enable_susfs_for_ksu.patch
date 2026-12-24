@@ -160,10 +160,10 @@ index 88e22811..76f903ce 100644
  
  endmenu
 diff --git a/kernel/Makefile b/kernel/Makefile
-index 05888d7b..208e7f0e 100644
+index afbe87d3..6fc439d6 100644
 --- a/kernel/Makefile
 +++ b/kernel/Makefile
-@@ -36,4 +36,14 @@ format:
+@@ -39,4 +39,14 @@ format:
  check-format:
  	$(FORMAT_FILES) | xargs -0 clang-format --dry-run --Werror
  
